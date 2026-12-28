@@ -43,7 +43,7 @@ else
 #---------------------------------------------------------------------------------------------------
 
 echo "=== DEBUG ==="
-sshd -T -f "$temp/sshd_config" 2>&1 | grep -i -E "password|error|bad|unsupported"
+sshd -T -f "$tmp/sshd_config" 2>&1 | grep -i -E "password|error|bad|unsupported"
 
 #-------------------------------------------------------------------------------------------------------
 
