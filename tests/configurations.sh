@@ -41,12 +41,6 @@ else
 		echo "HostKey $tmp/cle-hote"
 
 
-		echo "=== DEBUG ==="
-		sshd -T -f "$tmp/sshd_config" 2>&1 | grep -i -E  "password|error|bad|unsupported"
-
-
-
-
 
 
 	} > "$tmp/sshd_config"
