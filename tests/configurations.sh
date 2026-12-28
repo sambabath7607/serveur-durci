@@ -35,9 +35,25 @@ if pas_encore "$f"; then
 	passe "$f : pas encore écrit"
 else
 	ssh-keygen -q -t ed25519 -N '' -f "$tmp/cle-hote"
+
 	{
 		cat "$f"
 		echo "HostKey $tmp/cle-hote"
+
+#---------------------------------------------------------------------------------------------------
+
+echo "=== DEBUG ==="
+sshd -T -f "$TMP/sshd_config" 2>&1 | grep -i -E "password|error|bad|unsupported"
+
+#-------------------------------------------------------------------------------------------------------
+
+
+
+
+
+
+
+
 	} > "$tmp/sshd_config"
 	mkdir -p /run/sshd
 	if ! sshd -t -f "$tmp/sshd_config" 2> "$tmp/sortie"; then
