@@ -56,7 +56,7 @@ jobs:
       - uses: actions/checkout@v4
 
       - name: Tester les configurations
-        run: bash tests/configurations.sh
+        run: bash -x  tests/configurations.sh
 
   deploiement:
     name: Déploiement
