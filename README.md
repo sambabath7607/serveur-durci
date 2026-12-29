@@ -1,9 +1,10 @@
 # serveur-durci · centrale
 
-[![CI](https://github.com/donaldte/serveur-durci-centrale/actions/workflows/ci.yml/badge.svg)](https://github.com/donaldte/serveur-durci-centrale/actions/workflows/ci.yml)
+[![CI](https://github.com/sambabath7607/serveur-durci/actions/workflows/ci.yml/badge.svg)](https://github.com/sambabath7607/serveur-durci/actions/workflows/ci.yml)
+
 
 Mon serveur de production, décrit en code : un Ubuntu 24.04 durci et automatisé, qui sert
-**https://centrale.formationdevops.xyz**. Une commande le remet dans l'état décrit ici, autant
+**https://samba.formationdevops.xyz**. Une commande le remet dans l'état décrit ici, autant
 de fois qu'on veut : le deuxième passage dit « Rien à changer ».
 
 Projet 1 de la formation DevOps Runbookly.
